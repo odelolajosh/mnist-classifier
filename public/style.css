@@ -1,0 +1,32 @@
+.grid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  gap: 1rem;
+}
+
+button {
+  padding: 0.34rem 1rem;
+  outline: none;
+  border: none;
+}
+
+button#predict {
+  background-color: mediumseagreen;
+}
+
+#result {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#prediction {
+  font-size: 5rem;
+}
+
+#result small {
+  
+}
